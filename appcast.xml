@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>A1POS Terminal Updates</title>
+    <link>https://github.com/billinga1pos-glitch/A1-POS-Release</link>
+    <description>Most recent changes with links to updates.</description>
+    <language>en</language>
+    <item>
+      <title>Version 1.2.1 (Windows)</title>
+      <pubDate>Mon, 14 Dec 2026 16:05:39 +00:00</pubDate>
+      <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.1/A1POS-Terminal-Setup.exe" sparkle:version="1.2.1" sparkle:os="windows" length="17709710" type="application/octet-stream" />
+    </item>
+    <item>
+      <title>Version 1.2.2 (macOS)</title>
+      <pubDate>Mon, 14 Dec 2026 17:57:01 +0000</pubDate>
+      <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.2/A1POS-Terminal-macOS.zip"
+                 sparkle:version="1.2.2"
+                 sparkle:shortVersionString="1.2.2"
+                 sparkle:os="macos"
+                 sparkle:edSignature="x+U8WcrgwMz4RPVwFsJoEpxwIJ7TSuxwgbVJ5G/8DWDEf4wq3lNv/mlxwBUlsRHjQTkMwp34Vf5Oru1DHW8vCQ=="
+                 length="85658163"
+                 type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
