@@ -4,12 +4,7 @@
     <title>A1POS Terminal Updates</title>
     <link>https://github.com/billinga1pos-glitch/A1-POS-Release</link>
     <description>Most recent changes with links to updates.</description>
-    <language>en</language>
-    <item>
-      <title>Version 1.2.14 (Windows)</title>
-      <pubDate>Thu, 17 Dec 2026 18:35:05 +00:00</pubDate>
-      <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.14/A1POS-Terminal-Setup.exe" sparkle:version="1.2.14" sparkle:os="windows" length="17760808" type="application/octet-stream" />
-    </item>    <item>
+    <language>en</language>    <item>
       <title>Version 1.2.15 (macOS)</title>
       <pubDate>Thu, 17 Dec 2026 19:39:14 +0000</pubDate>
       <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.15/A1POS-Terminal-macOS.zip"
@@ -20,6 +15,12 @@
                  length="86127258"
                  type="application/octet-stream" />
     </item>
+    <item>
+      <title>Version 1.2.15 (Windows)</title>
+      <pubDate>Thu, 17 Dec 2026 19:47:27 +00:00</pubDate>
+      <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.15/A1POS-Terminal-Setup.exe" sparkle:version="1.2.15" sparkle:os="windows" length="17760910" type="application/octet-stream" />
+    </item>
   </channel>
 </rss>
+
 
