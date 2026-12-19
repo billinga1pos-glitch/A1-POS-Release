@@ -16,12 +16,13 @@
                  type="application/octet-stream" />
     </item>
     <item>
-      <title>Version 1.2.18 (Windows)</title>
-      <pubDate>Sat, 19 Dec 2026 18:31:04 +00:00</pubDate>
-      <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.18/A1POS-Terminal-Setup.exe" sparkle:version="1.2.18" sparkle:os="windows" length="17784462" type="application/octet-stream" />
+      <title>Version 1.2.19 (Windows)</title>
+      <pubDate>Sat, 19 Dec 2026 20:20:58 +00:00</pubDate>
+      <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.19/A1POS-Terminal-Setup.exe" sparkle:version="1.2.19" sparkle:os="windows" length="17784342" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
+
 
 
 
