@@ -6,11 +6,6 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
-      <title>Version 1.2.24 (Windows)</title>
-      <pubDate>Mon, 21 Dec 2026 16:05:27 +00:00</pubDate>
-      <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.24/A1POS-Terminal-Setup.exe" sparkle:version="1.2.24" sparkle:os="windows" length="17790653" type="application/octet-stream" />
-    </item>
-    <item>
       <title>Version 1.2.25 (macOS)</title>
       <pubDate>Tue, 22 Dec 2026 04:11:14 +0000</pubDate>
       <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.25/A1POS-Terminal-macOS.zip"
@@ -21,6 +16,12 @@
                  length="86869270"
                  type="application/octet-stream" />
     </item>
+    <item>
+      <title>Version 1.2.25 (Windows)</title>
+      <pubDate>Tue, 22 Dec 2026 04:19:37 +00:00</pubDate>
+      <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.25/A1POS-Terminal-Setup.exe" sparkle:version="1.2.25" sparkle:os="windows" length="17830368" type="application/octet-stream" />
+    </item>
   </channel>
 </rss>
+
 
