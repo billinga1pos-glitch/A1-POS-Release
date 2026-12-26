@@ -6,22 +6,21 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
-      <title>Version 1.2.26 (macOS)</title>
-      <pubDate>Tue, 22 Dec 2026 14:07:46 +0000</pubDate>
-      <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.26/A1POS-Terminal-macOS.zip"
-                 sparkle:version="1.2.26"
-                 sparkle:shortVersionString="1.2.26"
-                 sparkle:os="macos"
-                 sparkle:edSignature="HdA0KbmgUc7x4sHs9DiKHRUinXYSzlncD2/w1l7WkJpnw1xkCOJEmgpPcOFBzIGp8Ico+FLTvzrGGWhnFTwPDA=="
-                 length="86872895"
-                 type="application/octet-stream" />
-    </item>
-    <item>
       <title>Version 1.2.26 (Windows)</title>
       <pubDate>Tue, 22 Dec 2026 14:19:00 +00:00</pubDate>
       <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.26/A1POS-Terminal-Setup.exe" sparkle:version="1.2.26" sparkle:os="windows" length="17829337" type="application/octet-stream" />
     </item>
+    <item>
+      <title>Version 1.2.27 (macOS)</title>
+      <pubDate>Sat, 26 Dec 2026 00:01:14 +0000</pubDate>
+      <enclosure url="https://github.com/billinga1pos-glitch/A1-POS-Release/releases/download/v1.2.27/A1POS-Terminal-macOS.zip"
+                 sparkle:version="1.2.27"
+                 sparkle:shortVersionString="1.2.27"
+                 sparkle:os="macos"
+                 sparkle:edSignature="x+VV9+P7d8bcxBmzvy53PHqoPjLa+bcuy52Dw5jSemx4M6IFNnLg2402Wt+I9mQJw10IzWDMuve9juf49kaHBw=="
+                 length="87564216"
+                 type="application/octet-stream" />
+    </item>
   </channel>
 </rss>
-
 
